@@ -1,3 +1,8 @@
+## 10.0.0
+
+* Updated RuStore billing SDK to 10.0.0
+* Internal SDK changes for performance improvements
+
 ## 9.1.0
 
 * Updated RuStore billing SDK to 9.1.0
