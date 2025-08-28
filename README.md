@@ -69,7 +69,7 @@ flutter pub add flutter_rustore_billing
 
 ```
 dependencies:
-    flutter_rustore_billing: ^9.1.0
+    flutter_rustore_billing: ^10.0.0
 ```
 
 ### Обработка deeplink
