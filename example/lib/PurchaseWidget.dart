@@ -25,7 +25,7 @@ class _PurchaseWidget extends State<PurchaseWidget> {
   void reloadPurchases() {
     RustoreBillingClient.purchases().then((response) {
       setState(() {
-        purchases = response.purchases ?? [];
+        purchases = response.purchases;
       });
 
       for (final product in response.purchases) {

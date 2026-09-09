@@ -28,7 +28,9 @@ apply plugin: 'com.android.library'
 apply plugin: 'kotlin-android'
 
 android {
-    namespace 'ru.rustore.flutter_rustore_billing'
+    if (project.android.hasProperty("namespace")) {
+        namespace 'ru.rustore.flutter_rustore_billing'
+    }
 
     compileSdk 34
 
@@ -46,10 +48,10 @@ android {
     }
 
     defaultConfig {
-        minSdkVersion 23
+        minSdkVersion 24
     }
 }
 
 dependencies {
-    implementation("ru.rustore.sdk:billingclient:10.0.0")
+    implementation("ru.rustore.sdk:billingclient:10.3.1")
 }
